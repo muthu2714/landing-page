@@ -1,0 +1,33 @@
+body {
+  font-family: Arial;
+  text-align: center;
+}
+
+header {
+  background: blue;
+  color: white;
+  padding: 30px;
+}
+
+.features {
+  display: flex;
+  justify-content: space-around;
+  padding: 20px;
+}
+
+.box {
+  background: lightgray;
+  padding: 20px;
+  width: 100px;
+}
+
+.cta {
+  padding: 20px;
+}
+
+button {
+  padding: 10px 20px;
+  background: green;
+  color: white;
+  border: none;
+}
